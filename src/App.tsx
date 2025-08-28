@@ -1,11 +1,13 @@
 import './App.css'
-import Home from './pages/home/Home'
+import Calculadora from './pages/calculadora/Calculadora'
+
+
 
 function App() {
 
   return (
     <>
-        <Home />
+      <Calculadora/>
     </>
   )
 }
